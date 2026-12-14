@@ -38,4 +38,4 @@ Written with AI assistance and checked by automated tests.
 ## More
 
 - This sample on itch.io: <https://kelvarion.itch.io/godot-state-machine>
-- Dialogue, Quest & State Machine Kit (separate paid kit, not in this repository): <https://kelvarionworks.com/assets/?utm_source=github#godot-dialogue-quest>
+- Dialogue, Quest and State Machine Kit (separate paid kit, $15, not in this repository): branching dialogue, a quest tracker and the state machine. Buy on itch: <https://kelvarion.itch.io/godot-state-machine>
