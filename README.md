@@ -29,7 +29,7 @@ transition_to(&"Walk", {"speed": 200})
 
 ## How it was made
 
-Written with AI assistance and checked by automated tests.
+Made with AI tools: the code is written by AI and checked by automated tests.
 
 ## License
 
@@ -37,5 +37,7 @@ Written with AI assistance and checked by automated tests.
 
 ## More
 
+- Tutorial for the full kit: <https://kelvarionworks.com/assets/docs/dialogue-quest/tutorial/>
+- Documentation: <https://kelvarionworks.com/assets/docs/dialogue-quest/>
 - This sample on itch.io: <https://kelvarion.itch.io/godot-state-machine>
 - Dialogue, Quest and State Machine Kit (separate paid kit, $15, not in this repository): branching dialogue, a quest tracker and the state machine. Buy on itch: <https://kelvarion.itch.io/godot-state-machine>
