@@ -2,8 +2,9 @@ extends Node2D
 ## Demo character. All of its behaviour is in the states under StateMachine:
 ## open player.tscn to see them.
 
+const Art := preload("res://demo/art.gd")
 const BOUNDS := Rect2(40.0, 130.0, 1200.0, 540.0)
-const COLORS := {&"Idle": Color("#5ad1ff"), &"Walk": Color("#7be495"), &"Dash": Color("#ff9d5c")}
+const COLORS := {&"Idle": Color("#ffe3bd"), &"Walk": Color("#b8f0a0"), &"Dash": Color("#ffc25c")}
 
 var velocity := Vector2.ZERO
 var facing := Vector2.RIGHT
@@ -40,15 +41,13 @@ func _process(_delta: float) -> void:
 
 func _draw() -> void:
 	var state := state_machine.current_name()
-	var color: Color = COLORS.get(state, Color.WHITE)
-	draw_circle(Vector2(0, 16), 14.0, Color(0, 0, 0, 0.3))
+	var left := facing.x < 0.0
+	var hop := absf(sin(Time.get_ticks_msec() * 0.013)) * 8.0 if state == &"Walk" else 0.0
+	draw_set_transform(Vector2(0, 26), 0.0, Vector2(1.0, 0.4))
+	draw_circle(Vector2.ZERO, 24.0, Color(0.1, 0.08, 0.2, 0.4))
+	draw_set_transform(Vector2.ZERO)
 	if state == &"Dash":
-		for i in range(1, 5):
-			draw_circle(-facing * 17.0 * i, 18.0 - i * 3.0, Color(color, 0.5 - i * 0.1))
-	draw_circle(Vector2.ZERO, 19.0, Color("#0b1020"))
-	draw_circle(Vector2.ZERO, 16.0, color)
-	var side := facing.orthogonal() * 6.0
-	draw_circle(facing * 8.0 + side, 3.0, Color("#0b1020"))
-	draw_circle(facing * 8.0 - side, 3.0, Color("#0b1020"))
-	var font := ThemeDB.fallback_font
-	draw_string(font, Vector2(-40, -28), String(state), HORIZONTAL_ALIGNMENT_CENTER, 80, 15, color)
+		for i in range(4, 0, -1):
+			Art.tile(self, Art.DUNGEON, 112, -facing * 26.0 * i, 4.0, Color(1.0, 0.8, 0.45, 0.5 - i * 0.1), left)
+	Art.tile(self, Art.DUNGEON, 112, Vector2(0, -hop), 4.0, Color.WHITE, left)
+	Art.words(self, Vector2(-60, -42 - hop), String(state), 21, COLORS.get(state, Color.WHITE), HORIZONTAL_ALIGNMENT_CENTER, 120.0)

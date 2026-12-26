@@ -27,9 +27,10 @@ Override `enter(message)`, `exit()`, `update(delta)`, `physics_update(delta)`, `
 transition_to(&"Walk", {"speed": 200})
 ```
 
-## How it was made
+## Tests and art
 
-Made with AI tools: the code is written by AI and checked by automated tests.
+Checked by automated tests.
+The demo uses pixel art by Kenney (CC0) and the font Jersey 15 (SIL OFL 1.1), see `demo/art/CREDITS.txt`.
 
 ## License
 
