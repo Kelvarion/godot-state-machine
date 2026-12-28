@@ -3,6 +3,9 @@
 A node-based finite state machine in pure GDScript: one node and one script per state, with guards,
 history and revert, plus a small playable demo.
 
+If this saved you an hour, a quick star rating or 1-line comment on our itch.io page helps a tiny indie studio show up in search.
+[Rate or comment on itch.io](https://kelvarion.itch.io/godot-state-machine)
+
 Tested on Godot 4.3, 4.7.2 and 4.8 (standard build, Windows). Web, mobile and C# projects have not been tested.
 
 ## Try it
