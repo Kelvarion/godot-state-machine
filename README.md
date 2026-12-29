@@ -3,6 +3,11 @@
 A node-based finite state machine in pure GDScript: one node and one script per state, with guards,
 history and revert, plus a small playable demo.
 
+![The state machine demo scene](preview.png)
+
+[Free download and full kit on itch.io](https://kelvarion.itch.io/godot-state-machine) | [Tutorial for the full kit](https://kelvarionworks.com/assets/docs/dialogue-quest/tutorial/?utm_source=github)
+The picture is the free demo in this repository.
+
 If this saved you an hour, a quick star rating or 1-line comment on our itch.io page helps a tiny indie studio show up in search.
 [Rate or comment on itch.io](https://kelvarion.itch.io/godot-state-machine)
 
